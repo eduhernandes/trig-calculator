@@ -14,6 +14,22 @@
   --shadow: 0 18px 35px rgba(17, 24, 39, 0.08);
 }
 
+body.dark-mode {
+  --bg: #0f172a;
+  --panel: #111827;
+  --panel-alt: #1f2937;
+  --border: rgba(148, 163, 184, 0.2);
+  --text: #e5eefb;
+  --muted: #9aa8bd;
+  --accent-blue: #7cb4ff;
+  --accent-blue-soft: rgba(124, 180, 255, 0.14);
+  --accent-orange: #fbbf24;
+  --accent-orange-soft: rgba(251, 191, 36, 0.12);
+  --accent-green: #34d399;
+  --accent-green-soft: rgba(52, 211, 153, 0.12);
+  --shadow: 0 18px 35px rgba(2, 6, 23, 0.4);
+}
+
 * {
   box-sizing: border-box;
 }
@@ -28,6 +44,11 @@ body {
   font-family: "Inter", sans-serif;
   background: linear-gradient(180deg, #eef2f7 0%, #f8fafc 100%);
   color: var(--text);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+body.dark-mode {
+  background: linear-gradient(180deg, #020817 0%, #0f172a 100%);
 }
 
 button,
@@ -43,6 +64,55 @@ input {
 
 .topbar {
   margin-bottom: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.title-wrap {
+  flex: 1;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.action-btn {
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.5);
+  color: var(--text);
+  border-radius: 12px;
+  padding: 10px 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+body.dark-mode .action-btn {
+  background: rgba(15, 23, 42, 0.8);
+}
+
+.action-btn:hover,
+.action-btn:focus-visible {
+  transform: translateY(-1px);
+  border-color: var(--accent-blue);
+  outline: none;
+}
+
+.action-btn-primary {
+  background: linear-gradient(135deg, var(--accent-blue), #1d4ed8);
+  color: white;
+  border-color: transparent;
+}
+
+.btn-icon {
+  font-size: 1.05rem;
 }
 
 .eyebrow {
@@ -100,6 +170,12 @@ h1 {
   background: linear-gradient(180deg, rgba(37, 99, 235, 0.03), rgba(245, 158, 11, 0.02));
   border: 1px solid var(--border);
   border-radius: 18px;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+#triangle-figure,
+#triangle-figure * {
+  transition: all 0.24s ease;
 }
 
 .control-group {
@@ -215,6 +291,16 @@ input[type="range"] {
   border: 1px solid var(--border);
   border-radius: 18px;
   padding: 18px 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.formula-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+}
+
+body.dark-mode .formula-card {
+  background: linear-gradient(180deg, rgba(17, 24, 39, 0.98), rgba(31, 41, 55, 0.98));
 }
 
 .formula-tag {
@@ -291,6 +377,23 @@ input[type="range"] {
 
   .formula-list {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .topbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .header-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .action-btn {
+    flex: 1;
+    justify-content: center;
   }
 }
 

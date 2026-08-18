@@ -2,6 +2,8 @@ const angleInput = document.getElementById('angle');
 const hypotenuseInput = document.getElementById('hypotenuse');
 const angleValue = document.getElementById('angleValue');
 const radiansValue = document.getElementById('radiansValue');
+const themeToggle = document.getElementById('themeToggle');
+const resetButton = document.getElementById('resetButton');
 
 const sinusFormula = document.getElementById('sinFormula');
 const cosinusFormula = document.getElementById('cosFormula');
@@ -138,8 +140,29 @@ function updateResults() {
   tanValue.textContent = formatNumber(tanValueNumber);
 }
 
+function toggleTheme() {
+  const isDarkMode = document.body.classList.toggle('dark-mode');
+  const icon = themeToggle.querySelector('.btn-icon');
+  const label = themeToggle.querySelector('.btn-label');
+
+  icon.textContent = isDarkMode ? '🌙' : '☀️';
+  label.textContent = isDarkMode ? 'Escuro' : 'Claro';
+  themeToggle.setAttribute('aria-pressed', String(isDarkMode));
+}
+
+function resetApp() {
+  angleInput.value = 30;
+  hypotenuseInput.value = 100;
+  if (!document.body.classList.contains('dark-mode')) {
+    document.body.classList.remove('dark-mode');
+  }
+  updateResults();
+}
+
 angleInput.addEventListener('input', updateResults);
 hypotenuseInput.addEventListener('input', updateResults);
+resetButton.addEventListener('click', resetApp);
+themeToggle.addEventListener('click', toggleTheme);
 
 presetButtons.forEach((button) => {
   button.addEventListener('click', () => {
