@@ -1,5 +1,11 @@
 # Razões Trigonométricas
 
+<div align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</div>
+
 Aplicativo web interativo para explorar as funções trigonométricas seno, cosseno e tangente em um triângulo retângulo.
 
 ## Visão geral
@@ -47,9 +53,17 @@ trig-calculator/
 ├── styles.css
 ├── script.js
 ├── README.md
+├── requisitos.md
 ├── plano-melhorias.md
 └──
 ```
+
+## Documentação do projeto
+
+A documentação funcional e de escopo do projeto está disponível em:
+
+- [requisitos.md](requisitos.md)
+- [plano-melhorias.md](plano-melhorias.md)
 
 ## Como executar
 
@@ -82,21 +96,26 @@ http://localhost:8000
 - Vanilla JavaScript
 - SVG para a representação gráfica
 
+## Roadmap
+
+### Implementado
+- edição dos três lados do triângulo
+- recalculo em tempo real
+- fórmulas e explicação passo a passo
+- destaque visual dos lados e do ângulo
+- legenda visual do triângulo
+- reset e tema claro/escuro
+- responsividade
+
+### Próximas melhorias
+- comparação entre ângulos
+- modo de apresentação/foco em aula
+- refinamento de validações e feedback visual
+- exportação de imagem e recursos extras
+
 ## Observações
 
 Este projeto foi pensado como ferramenta educacional e visual. A ideia é facilitar a compreensão das relações entre ângulo e lados de um triângulo retângulo.
-
-## Melhorias futuras
-
-O roadmap do projeto está documentado em:
-
-- [plano-melhorias.md](plano-melhorias.md)
-
-Entre as próximas melhorias previstas estão:
-- comparação entre ângulos
-- modo de apresentação
-- refinamento de validações e feedback visual
-- exportação e recursos extras de aula
 
 ## Licença
 
