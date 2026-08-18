@@ -49,15 +49,15 @@
             </desc>
 
             <g id="triangle-figure">
-              <path id="trianglePath" d="" fill="rgba(44, 123, 229, 0.08)" stroke="#2563eb" stroke-width="4" />
-              <path id="angleArc" d="" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" />
+              <path id="trianglePath" d="" fill="rgba(37, 99, 235, 0.10)" stroke="#2563eb" stroke-width="4" />
+              <path id="angleArc" d="" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" />
 
-              <line id="adjacentGuide" x1="0" y1="0" x2="0" y2="0" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="7 8" />
-              <line id="oppositeGuide" x1="0" y1="0" x2="0" y2="0" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="7 8" />
+              <line id="adjacentGuide" x1="0" y1="0" x2="0" y2="0" stroke="#10b981" stroke-width="4" stroke-linecap="round" />
+              <line id="oppositeGuide" x1="0" y1="0" x2="0" y2="0" stroke="#2563eb" stroke-width="4" stroke-linecap="round" />
 
-              <circle id="pointA" cx="0" cy="0" r="6" fill="#1f2937" />
-              <circle id="pointB" cx="0" cy="0" r="6" fill="#1f2937" />
-              <circle id="pointC" cx="0" cy="0" r="6" fill="#1f2937" />
+              <circle id="pointA" cx="0" cy="0" r="6.5" fill="#111827" />
+              <circle id="pointB" cx="0" cy="0" r="6.5" fill="#111827" />
+              <circle id="pointC" cx="0" cy="0" r="6.5" fill="#111827" />
 
               <text id="angleLabel" x="0" y="0" class="angle-label">θ</text>
               <text id="oppositeLabel" x="0" y="0" class="side-label side-label-opposite">Cateto Oposto</text>
@@ -65,6 +65,25 @@
               <text id="hypotenuseLabel" x="0" y="0" class="side-label side-label-hypotenuse">Hipotenusa</text>
             </g>
           </svg>
+
+          <div class="legend-box" aria-label="Legenda do triângulo">
+            <div class="legend-item">
+              <span class="legend-swatch swatch-blue"></span>
+              <span>Cateto Oposto</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-swatch swatch-green"></span>
+              <span>Cateto Adjacente</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-swatch swatch-orange"></span>
+              <span>Ângulo θ</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-swatch swatch-purple"></span>
+              <span>Hipotenusa</span>
+            </div>
+          </div>
         </section>
 
         <aside class="panel controls-panel">

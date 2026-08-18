@@ -3,6 +3,30 @@
 ## Objetivo
 Elevar o aplicativo de uma ferramenta visual básica para uma experiência didática mais completa, com melhor clareza visual, mais flexibilidade de entrada e maior valor pedagógico.
 
+## Status atual da implementação
+
+### Concluído
+- [x] Permitir edição da hipotenusa, do cateto oposto e do cateto adjacente
+- [x] Ajustar o triângulo dinamicamente em tempo real conforme o ângulo e os lados
+- [x] Exibir fórmulas com valores numéricos e resultado final
+- [x] Adicionar explicação passo a passo de seno, cosseno e tangente
+- [x] Melhorar o contraste visual dos lados e do ângulo no desenho
+- [x] Incluir legenda visual dos elementos do triângulo
+- [x] Adicionar reset do estado inicial
+- [x] Adicionar alternância de tema claro/escuro
+- [x] Melhorar a responsividade e feedback visual geral
+
+### Parcialmente concluído
+- [ ] Aprimorar validações de entrada com mensagens mais amigáveis e limites educacionais
+- [ ] Incluir comparação entre ângulos e cenários de estudo
+- [ ] Criar modo de apresentação ou foco em aula
+- [ ] Expandir recursos avançados como exportação, impressão ou histórico
+
+### Em fila para a próxima fase
+- [ ] Modo de comparação entre ângulos
+- [ ] Modo de apresentação / foco em aula
+- [ ] Recursos extras de exportação e relatórios
+
 ---
 
 ## Fase 1 — Melhorar a usabilidade imediata
