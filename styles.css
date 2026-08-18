@@ -280,6 +280,13 @@ input[type="range"] {
   grid-column: 1 / -1;
 }
 
+.formula-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(260px, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
 .formula-list {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -301,6 +308,64 @@ input[type="range"] {
 
 body.dark-mode .formula-card {
   background: linear-gradient(180deg, rgba(17, 24, 39, 0.98), rgba(31, 41, 55, 0.98));
+}
+
+.explanation-panel {
+  background: var(--panel-alt);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 18px 16px;
+}
+
+.explanation-panel h3 {
+  margin: 0 0 14px;
+  font-size: 1rem;
+}
+
+.explanation-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.explanation-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.mini-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 42px;
+  padding: 6px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: lowercase;
+}
+
+.tag-sin {
+  background: var(--accent-blue-soft);
+  color: var(--accent-blue);
+}
+
+.tag-cos {
+  background: var(--accent-green-soft);
+  color: #047857;
+}
+
+.tag-tan {
+  background: var(--accent-orange-soft);
+  color: #b45309;
+}
+
+.explanation-item p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.55;
 }
 
 .formula-tag {
@@ -373,6 +438,10 @@ body.dark-mode .formula-card {
 
   .visual-panel {
     min-height: auto;
+  }
+
+  .formula-layout {
+    grid-template-columns: 1fr;
   }
 
   .formula-list {

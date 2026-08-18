@@ -14,6 +14,9 @@ const tangenteFormula = document.getElementById('tanFormula');
 const sinValue = document.getElementById('sinValue');
 const cosValue = document.getElementById('cosValue');
 const tanValue = document.getElementById('tanValue');
+const sinExplanation = document.getElementById('sinExplanation');
+const cosExplanation = document.getElementById('cosExplanation');
+const tanExplanation = document.getElementById('tanExplanation');
 
 const trianglePath = document.getElementById('trianglePath');
 const angleArc = document.getElementById('angleArc');
@@ -161,6 +164,10 @@ function updateResults() {
   sinValue.textContent = formatNumber(sinValueNumber);
   cosValue.textContent = formatNumber(cosValueNumber);
   tanValue.textContent = formatNumber(tanValueNumber);
+
+  sinExplanation.textContent = `A razão do cateto oposto pela hipotenusa. Neste caso: ${formatNumber(opposite)} ÷ ${formatNumber(hypotenuse)} = ${formatNumber(sinValueNumber)}.`;
+  cosExplanation.textContent = `A razão do cateto adjacente pela hipotenusa. Neste caso: ${formatNumber(adjacent)} ÷ ${formatNumber(hypotenuse)} = ${formatNumber(cosValueNumber)}.`;
+  tanExplanation.textContent = `A razão do cateto oposto pelo cateto adjacente. Neste caso: ${formatNumber(opposite)} ÷ ${formatNumber(adjacent)} = ${formatNumber(tanValueNumber)}.`;
 }
 
 function toggleTheme() {

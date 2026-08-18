@@ -122,24 +122,44 @@
             <h2 id="resultados-titulo">Resultados</h2>
           </div>
 
-          <div class="formula-list">
-            <article class="formula-card">
-              <span class="formula-tag formula-sin">Seno</span>
-              <p id="sinFormula" class="formula-text">sin(30°) = 50.00 / 100.00</p>
-              <p id="sinValue" class="formula-value">0.50</p>
-            </article>
+          <div class="formula-layout">
+            <div class="formula-list">
+              <article class="formula-card">
+                <span class="formula-tag formula-sin">Seno</span>
+                <p id="sinFormula" class="formula-text">sin(30°) = 50.00 / 100.00</p>
+                <p id="sinValue" class="formula-value">0.50</p>
+              </article>
 
-            <article class="formula-card">
-              <span class="formula-tag formula-cos">Cosseno</span>
-              <p id="cosFormula" class="formula-text">cos(30°) = 86.60 / 100.00</p>
-              <p id="cosValue" class="formula-value">0.87</p>
-            </article>
+              <article class="formula-card">
+                <span class="formula-tag formula-cos">Cosseno</span>
+                <p id="cosFormula" class="formula-text">cos(30°) = 86.60 / 100.00</p>
+                <p id="cosValue" class="formula-value">0.87</p>
+              </article>
 
-            <article class="formula-card">
-              <span class="formula-tag formula-tan">Tangente</span>
-              <p id="tanFormula" class="formula-text">tan(30°) = 50.00 / 86.60</p>
-              <p id="tanValue" class="formula-value">0.58</p>
-            </article>
+              <article class="formula-card">
+                <span class="formula-tag formula-tan">Tangente</span>
+                <p id="tanFormula" class="formula-text">tan(30°) = 50.00 / 86.60</p>
+                <p id="tanValue" class="formula-value">0.58</p>
+              </article>
+            </div>
+
+            <div class="explanation-panel" aria-live="polite">
+              <h3>Passo a passo</h3>
+              <div class="explanation-item">
+                <span class="mini-tag tag-sin">sin</span>
+                <p id="sinExplanation">A razão do cateto oposto pela hipotenusa. Neste caso: 50.00 ÷ 100.00 = 0.50.</p>
+              </div>
+
+              <div class="explanation-item">
+                <span class="mini-tag tag-cos">cos</span>
+                <p id="cosExplanation">A razão do cateto adjacente pela hipotenusa. Neste caso: 86.60 ÷ 100.00 = 0.87.</p>
+              </div>
+
+              <div class="explanation-item">
+                <span class="mini-tag tag-tan">tan</span>
+                <p id="tanExplanation">A razão do cateto oposto pelo cateto adjacente. Neste caso: 50.00 ÷ 86.60 = 0.58.</p>
+              </div>
+            </div>
           </div>
         </section>
       </main>
