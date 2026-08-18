@@ -1,5 +1,7 @@
 const angleInput = document.getElementById('angle');
 const hypotenuseInput = document.getElementById('hypotenuse');
+const oppositeInput = document.getElementById('opposite');
+const adjacentInput = document.getElementById('adjacent');
 const angleValue = document.getElementById('angleValue');
 const radiansValue = document.getElementById('radiansValue');
 const themeToggle = document.getElementById('themeToggle');
@@ -113,21 +115,38 @@ function updateTriangleVisualization(thetaDegrees, hypotenuse) {
 
 function updateResults() {
   const thetaDegrees = clamp(Number(angleInput.value), 1, 89);
+  const thetaRadians = (thetaDegrees * Math.PI) / 180;
 
-  const rawHypotenuse = Number(hypotenuseInput.value);
-  const hypotenuse = Number.isFinite(rawHypotenuse)
-    ? clamp(rawHypotenuse, 1, 300)
-    : 100;
+  const activeField = document.activeElement?.id;
+  let hypotenuse = Number(hypotenuseInput.value);
+  let opposite = Number(oppositeInput.value);
+  let adjacent = Number(adjacentInput.value);
+
+  if (activeField === 'hypotenuse') {
+    hypotenuse = Number.isFinite(hypotenuse) ? clamp(hypotenuse, 1, 300) : 100;
+    opposite = hypotenuse * Math.sin(thetaRadians);
+    adjacent = hypotenuse * Math.cos(thetaRadians);
+  } else if (activeField === 'opposite') {
+    opposite = Number.isFinite(opposite) ? clamp(opposite, 1, 300) : 50;
+    hypotenuse = opposite / Math.sin(thetaRadians);
+    adjacent = hypotenuse * Math.cos(thetaRadians);
+  } else if (activeField === 'adjacent') {
+    adjacent = Number.isFinite(adjacent) ? clamp(adjacent, 1, 300) : 86.6;
+    hypotenuse = adjacent / Math.cos(thetaRadians);
+    opposite = hypotenuse * Math.sin(thetaRadians);
+  } else {
+    hypotenuse = Number.isFinite(hypotenuse) ? clamp(hypotenuse, 1, 300) : 100;
+    opposite = hypotenuse * Math.sin(thetaRadians);
+    adjacent = hypotenuse * Math.cos(thetaRadians);
+  }
 
   angleInput.value = thetaDegrees;
-  hypotenuseInput.value = hypotenuse;
+  hypotenuseInput.value = Number(hypotenuse.toFixed(2));
+  oppositeInput.value = Number(opposite.toFixed(2));
+  adjacentInput.value = Number(adjacent.toFixed(2));
   angleValue.textContent = `${thetaDegrees}°`;
 
-  const thetaRadians = (thetaDegrees * Math.PI) / 180;
   radiansValue.textContent = `${thetaRadians.toFixed(2)} rad`;
-
-  const opposite = hypotenuse * Math.sin(thetaRadians);
-  const adjacent = hypotenuse * Math.cos(thetaRadians);
 
   const sinValueNumber = opposite / hypotenuse;
   const cosValueNumber = adjacent / hypotenuse;
@@ -157,6 +176,8 @@ function toggleTheme() {
 function resetApp() {
   angleInput.value = 30;
   hypotenuseInput.value = 100;
+  oppositeInput.value = 50;
+  adjacentInput.value = 86.6;
   if (!document.body.classList.contains('dark-mode')) {
     document.body.classList.remove('dark-mode');
   }
@@ -165,6 +186,8 @@ function resetApp() {
 
 angleInput.addEventListener('input', updateResults);
 hypotenuseInput.addEventListener('input', updateResults);
+oppositeInput.addEventListener('input', updateResults);
+adjacentInput.addEventListener('input', updateResults);
 resetButton.addEventListener('click', resetApp);
 themeToggle.addEventListener('click', toggleTheme);
 
