@@ -8,6 +8,10 @@
 
 Aplicativo web interativo para explorar as funções trigonométricas seno, cosseno e tangente em um triângulo retângulo.
 
+<div align="center">
+  <img width="900" src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=1200&q=80" alt="Capa visual do projeto com triângulo e cálculos matemáticos" />
+</div>
+
 ## Visão geral
 
 Este projeto foi desenvolvido com HTML5, CSS3 e JavaScript puro, com foco em UX/UI clara, responsividade e visualização dinâmica do triângulo.
@@ -112,6 +116,25 @@ http://localhost:8000
 - modo de apresentação/foco em aula
 - refinamento de validações e feedback visual
 - exportação de imagem e recursos extras
+
+## Como contribuir
+
+Contribuições são bem-vindas! Para colaborar com o projeto:
+
+1. Faça um fork do repositório.
+2. Crie uma branch para sua melhoria:
+   ```bash
+   git checkout -b feature/nova-melhoria
+   ```
+3. Faça suas alterações e teste localmente.
+4. Verifique se a lógica continua funcionando com o carregamento do projeto.
+5. Envie um pull request com uma descrição clara do que foi melhorado.
+
+### Sugestões de contribuição
+- melhorar a visualização do triângulo
+- adicionar novos modos de ensino
+- ajustar acessibilidade e UX/UI
+- incluir comparações entre ângulos e situações didáticas
 
 ## Observações
 
