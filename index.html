@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Razões Trigonométricas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Matemática visual</p>
+          <h1>Razões Trigonométricas</h1>
+        </div>
+      </header>
+
+      <main class="app-grid">
+        <section class="panel visual-panel" aria-labelledby="triangulo-titulo">
+          <div class="panel-header">
+            <h2 id="triangulo-titulo">Triângulo retângulo</h2>
+          </div>
+
+          <svg
+            id="triangle-svg"
+            viewBox="0 0 620 360"
+            role="img"
+            aria-labelledby="svgTitle svgDesc"
+          >
+            <title id="svgTitle">Triângulo com ângulo θ e lados destacados</title>
+            <desc id="svgDesc">
+              Representação dinâmica do triângulo retângulo mostrando o ângulo theta,
+              cateto oposto, cateto adjacente e hipotenusa.
+            </desc>
+
+            <g id="triangle-figure">
+              <path id="trianglePath" d="" fill="rgba(44, 123, 229, 0.08)" stroke="#2563eb" stroke-width="4" />
+              <path id="angleArc" d="" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" />
+
+              <line id="adjacentGuide" x1="0" y1="0" x2="0" y2="0" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="7 8" />
+              <line id="oppositeGuide" x1="0" y1="0" x2="0" y2="0" stroke="#d1d5db" stroke-width="1.5" stroke-dasharray="7 8" />
+
+              <circle id="pointA" cx="0" cy="0" r="6" fill="#1f2937" />
+              <circle id="pointB" cx="0" cy="0" r="6" fill="#1f2937" />
+              <circle id="pointC" cx="0" cy="0" r="6" fill="#1f2937" />
+
+              <text id="angleLabel" x="0" y="0" class="angle-label">θ</text>
+              <text id="oppositeLabel" x="0" y="0" class="side-label side-label-opposite">Cateto Oposto</text>
+              <text id="adjacentLabel" x="0" y="0" class="side-label side-label-adjacent">Cateto Adjacente</text>
+              <text id="hypotenuseLabel" x="0" y="0" class="side-label side-label-hypotenuse">Hipotenusa</text>
+            </g>
+          </svg>
+        </section>
+
+        <aside class="panel controls-panel">
+          <div class="panel-header">
+            <h2>Configurações</h2>
+          </div>
+
+          <div class="control-group">
+            <div class="label-row">
+              <label for="angle">Ângulo θ</label>
+              <output id="angleValue" for="angle">30°</output>
+            </div>
+            <input id="angle" type="range" min="1" max="89" value="30" />
+          </div>
+
+          <div class="control-group">
+            <label for="hypotenuse">Hipotenusa</label>
+            <div class="input-with-unit">
+              <input id="hypotenuse" type="number" min="10" max="300" step="1" value="100" />
+              <span>u</span>
+            </div>
+          </div>
+
+          <div class="preset-row" aria-label="Valores rápidos de ângulo">
+            <button type="button" class="preset-btn" data-angle="30">30°</button>
+            <button type="button" class="preset-btn" data-angle="45">45°</button>
+            <button type="button" class="preset-btn" data-angle="60">60°</button>
+            <button type="button" class="preset-btn" data-angle="75">75°</button>
+          </div>
+
+          <div class="summary-box">
+            <p>Conversão em radianos</p>
+            <strong id="radiansValue">0.52 rad</strong>
+          </div>
+        </aside>
+
+        <section class="panel results-panel" aria-labelledby="resultados-titulo">
+          <div class="panel-header">
+            <h2 id="resultados-titulo">Resultados</h2>
+          </div>
+
+          <div class="formula-list">
+            <article class="formula-card">
+              <span class="formula-tag formula-sin">Seno</span>
+              <p id="sinFormula" class="formula-text">sin(30°) = 50.00 / 100.00</p>
+              <p id="sinValue" class="formula-value">0.50</p>
+            </article>
+
+            <article class="formula-card">
+              <span class="formula-tag formula-cos">Cosseno</span>
+              <p id="cosFormula" class="formula-text">cos(30°) = 86.60 / 100.00</p>
+              <p id="cosValue" class="formula-value">0.87</p>
+            </article>
+
+            <article class="formula-card">
+              <span class="formula-tag formula-tan">Tangente</span>
+              <p id="tanFormula" class="formula-text">tan(30°) = 50.00 / 86.60</p>
+              <p id="tanValue" class="formula-value">0.58</p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
