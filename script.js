@@ -113,7 +113,11 @@ function updateTriangleVisualization(thetaDegrees, hypotenuse) {
 
 function updateResults() {
   const thetaDegrees = clamp(Number(angleInput.value), 1, 89);
-  const hypotenuse = clamp(Number(hypotenuseInput.value) || 100, 10, 300);
+
+  const rawHypotenuse = Number(hypotenuseInput.value);
+  const hypotenuse = Number.isFinite(rawHypotenuse)
+    ? clamp(rawHypotenuse, 1, 300)
+    : 100;
 
   angleInput.value = thetaDegrees;
   hypotenuseInput.value = hypotenuse;
